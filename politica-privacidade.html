@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidade</title>
+  <style>
+    :root{--bg:#ffffff;--text:#111827;--muted:#6b7280;--card:#f9fafb;--border:#e5e7eb}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.6}
+    main{max-width:900px;margin:48px auto;padding:0 16px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px}
+    h1{font-size:2rem;margin:0 0 16px}
+    h2{font-size:1.25rem;margin:24px 0 10px}
+    p{margin:10px 0;color:var(--text)}
+    ul{margin:10px 0 0 18px}
+    li{margin:6px 0;color:var(--text)}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <h1>Política de Privacidade</h1>
+
+      <p>
+        Nossa Política de Privacidade tem como objetivo explicar de forma clara como funciona o aplicativo da nossa rádio e quais informações são tratadas durante sua utilização.
+      </p>
+
+      <h2>Coleta de Informações</h2>
+      <p>
+        Nosso aplicativo não solicita cadastro, não coleta dados pessoais dos usuários e não armazena informações de identificação pessoal.
+        O aplicativo é utilizado exclusivamente para a reprodução da programação da rádio pela internet.
+      </p>
+
+      <h2>Uso do Aplicativo</h2>
+      <p>
+        O aplicativo funciona apenas como um reprodutor de áudio online, permitindo que os usuários acompanhem a programação da emissora em tempo real.
+      </p>
+
+      <h2>Compartilhamento de Informações</h2>
+      <p>
+        Como não realizamos coleta de dados pessoais, nenhuma informação é compartilhada, comercializada ou disponibilizada para terceiros.
+      </p>
+
+      <h2>Links Externos</h2>
+      <p>
+        O aplicativo pode disponibilizar acesso a redes sociais, websites e outros canais oficiais da emissora.
+        Ao acessar esses serviços, o usuário estará sujeito às políticas de privacidade dos respectivos responsáveis.
+      </p>
+
+      <h2>Segurança</h2>
+      <p>
+        Como o aplicativo não armazena dados pessoais dos usuários, não há tratamento ou armazenamento de informações de identificação individual.
+      </p>
+
+      <h2>Consentimento</h2>
+      <p>
+        Ao utilizar o aplicativo, o usuário declara estar ciente dos termos descritos nesta Política de Privacidade.
+      </p>
+
+      <h2>Contato</h2>
+      <p>
+        Em caso de dúvidas sobre esta Política de Privacidade, entre em contato através dos canais oficiais da emissora.
+      </p>
+
+      <p class="muted" style="margin-top:22px">
+        Última atualização: <span id="date"></span>
+      </p>
+    </article>
+  </main>
+
+  <script>
+    // Preenche a data de forma automática (opcional)
+    const el = document.getElementById('date');
+    if (el) el.textContent = new Date().toLocaleDateString('pt-BR');
+  </script>
+</body>
+</html>
+
